@@ -1,0 +1,340 @@
+/*. is used to define class
+  # is used to define id
+  you can have multiple ids inside a class*/
+/*body {
+  background-image: url(background-image.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+}
+  Background image^*/
+.f1 {
+  font-family: sans-serif, arial, helvetica; /*arial and helvetica and backup fonts*/
+  font-size: 1.25em;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.f2 {
+  font-family: "Roboto", sans-serif; /*google font*/
+  font-weight: 900;
+  font-style: oblique;
+}
+
+.b1 {
+  border-style: ridge;
+  border-width: 3px;
+  border-color: darkorange;
+  /*instead of the above 3 we can use
+   border: 3px ridge darkorange */
+  border-radius: 8px;
+  border-bottom: 5px solid darkorange;
+  /*similarly left right top*/
+}
+
+.sh1 {
+  text-shadow: 3px 3px 3px rgb(51, 184, 51), -3px -3px 3px rgb(1, 147, 196);
+  /*horizontal offset, vertical offset, blurr, color*/
+}
+
+#box1 {
+  width: 500px;
+  height: 100px;
+  background-color: antiquewhite;
+  box-shadow: 3px 3px 3px rgb(51, 184, 51);
+  margin: 10px; /*space around the element*/
+  margin-left: auto;
+  /*auto makes sure the element sticks to the opposite site, 
+  if side is not mentioned the element will be center aligned*/
+}
+
+#box2 {
+  border: 3px solid;
+  padding: 10px;
+  display: flow-root; /*any floats stay inside the box*/
+}
+
+/*float = allow other elements to flow around it*/
+#img1 {
+  float: left;
+  margin: 10px;
+  height: 100px;
+  width: 100px;
+}
+#img2 {
+  float: right;
+  margin: 10px;
+  height: 100px;
+  width: 100px;
+}
+
+#box3 {
+  border: 2px solid;
+  height: 50px;
+  overflow: auto; /*visible - normal
+                  hidden - hidden
+                  clip - similar to hidden, is used with overflow-clip-margin
+                  scroll - gives vertical and horizontal scroll bars
+                  auto - gives the needed scroll bars*/
+}
+/*relative - relative to where it normally is
+    fixed - relative to viewport
+    absolute - relative to nearest ancestor(eg-is the box1 is in box2 and box1 is absolute then it will move with box2 if it is moved
+    sticky - based on scroll position(similar to fixed but has its own assigned space)
+    static - default*/
+#box4 {
+  /*position: relative;
+  top : 100px;
+  left: 100px;*/
+  position: fixed;
+  right: 0px;
+  bottom: 0px;
+  /*position: absolute;*/
+  /*position: sticky;*/
+  /*position: static;*/
+  width: 200px;
+  height: 200px;
+  background-color: blueviolet;
+}
+/*pseudoclasses*/
+a:link {
+  color: #ff00b3;
+}
+a:hover {
+  color: green;
+  font-size: larger;
+}
+a:active {
+  color: blue;
+}
+a:visited {
+  color: black;
+}
+/*
+li:hover {
+  background-color: aqua;
+}
+li:not(:hover) {
+  background-color: yellow;
+}
+li:nth-child(2n + 1) {
+  background-color: red;
+}
+*/
+#greetings p {
+  background-color: aqua;
+  padding: 10px;
+  display: none;
+}
+#greetings:hover p {
+  display: block;
+}
+#h1a::first-letter {
+  font-size: 2em;
+  font-style: italic;
+}
+#pa::first-line {
+  background-color: blue;
+}
+#pa::selection {
+  color: lightgreen;
+  background-color: black;
+}
+
+.pagination {
+  text-align: center;
+}
+.pagination a {
+  color: blue;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+.pagination a.active {
+  background-color: lightgreen;
+  font-weight: bold;
+  border-radius: 10px;
+}
+.pagination a:hover:not(.active) {
+  background-color: lightgrey;
+  border-radius: 10px;
+}
+.dropdown {
+  display: inline;
+}
+.dropdown button {
+  background-color: black;
+  color: lightgreen;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+.dropdown a {
+  display: block;
+  color: lightgreen;
+  text-decoration: none;
+  padding: 10px;
+}
+.dropdown .content {
+  display: none;
+  background-color: black;
+  position: absolute;
+  min-width: 150px;
+  box-shadow: 10px 10px 10px;
+}
+.dropdown:hover .content {
+  display: block;
+}
+.dropdown a:hover {
+  background-color: darkgrey;
+}
+
+#h1b {
+  text-align: center;
+}
+
+.navbar ul {
+  list-style-type: none;
+  background-color: grey;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+.navbar li {
+  float: left;
+}
+.navbar a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 20px;
+  display: block;
+  text-align: center;
+}
+#trans1 {
+  width: 250px;
+  height: 250px;
+  border: 5px solid;
+  font-size: 13em;
+  text-align: center;
+  background-color: rgb(57, 228, 57);
+  transform: translate(30px, 30px); /*moves the element(x , y)*/
+  transform: rotateX(30deg); /*x y z available*/
+  transform: scale(0.8, 0.8); /*scaling on that axes*/
+  transform: skew(175deg, 175deg);
+}
+#animate1 {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(247, 64, 64);
+  font-size: 11em;
+  text-align: center;
+  animation-name: slideleft;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-play-state: running;
+  animation-timing-function: steps(10);
+}
+@keyframes slideleft {
+  from {
+    transform: translateX(200%);
+  }
+}
+@keyframes slideright {
+  to {
+    transform: translateX(200%);
+  }
+}
+@keyframes slideup {
+  from {
+    transform: translateY(200%);
+  }
+}
+@keyframes slidedown {
+  to {
+    transform: translateY(200%);
+  }
+}
+@keyframes rotate {
+  80% {
+    transform: rotateX(360deg);
+  }
+}
+@keyframes grow {
+  100% {
+    transform: scale(1.5, 1.5);
+  }
+}
+@keyframes fade {
+  50% {
+    opacity: 0;
+  }
+}
+@keyframes colorchange {
+  0% {
+    background-color: rgb(247, 64, 64);
+  }
+  20% {
+    background-color: rgb(247, 143, 64);
+  }
+  40% {
+    background-color: rgb(64, 247, 91);
+  }
+  60% {
+    background-color: rgb(64, 226, 247);
+  }
+  80% {
+    background-color: rgb(64, 79, 247);
+  }
+  100% {
+    background-color: rgb(195, 64, 247);
+  }
+}
+@keyframes glow {
+  50% {
+    box-shadow: 0px 0px 50px rgb(255, 56, 242);
+  }
+}
+* {
+  box-sizing: border-box;
+}
+#hwl {
+  background-color: rgb(90, 90, 90);
+  text-align: center;
+  padding: 10px;
+}
+.navbarwl {
+  background-color: black;
+  height: 50px;
+}
+aside {
+  width: 20%;
+  float: left;
+  padding: 10px;
+}
+section {
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+article {
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+#fwl {
+  display: block;
+  clear: both;
+  background-color: rgb(90, 90, 90);
+  text-align: center;
+  padding: 10px;
+}
+@media screen and (max-width: 600px) {
+  aside,
+  section,
+  article {
+    width: 100%;
+  }
+}

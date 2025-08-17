@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Arnav",
+    "age": "18",
+    "isEmployed": false
+  },
+  {
+    "name": "Anagha",
+    "age": "18",
+    "isEmployed": true
+  },
+  {
+    "name": "Abha",
+    "age": "50",
+    "isEmployed": true
+  },
+  {
+    "name": "Anand",
+    "age": "51",
+    "isEmployed": false
+  }
+]

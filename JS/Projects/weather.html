@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+  </head>
+  <body>
+    <form class="weatherform">
+      <input type="text" class="cityinput" placeholder="Enter city name" />
+      <button type="submit" onclick="">Get weather</button>
+    </form>
+    <div class="card" style="display: none"></div>
+    <script src="weather.js"></script>
+  </body>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f1f1;
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+      align-items: center;
+      text-align: center;
+    }
+    .weatherform {
+      margin: 20px;
+    }
+    .cityinput {
+      padding: 10px;
+      font-size: 2em;
+      font-weight: bold;
+      border: 2px solid rgba(0, 0, 0, 0.177);
+      border-radius: 5px;
+      margin: 10px;
+      width: 300px;
+    }
+    button[type="submit"] {
+      padding: 10px 20px;
+      font-size: 2em;
+      font-weight: bold;
+      background-color: rgb(76, 175, 80);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    button[type="submit"]:hover {
+      background-color: rgb(61, 157, 68);
+    }
+    .card {
+      background: linear-gradient(180deg, lightblue, rgba(255, 157, 0, 0.655));
+      padding: 20px;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.275);
+      display: flex;
+      flex-direction: column;
+      align-self: center;
+      border-radius: 10px;
+      min-width: 300px;
+    }
+    .citydisplay,
+    .tempdisplay {
+      font-size: 3.5em;
+      margin-top: 0;
+      margin-bottom: 25px;
+    }
+    p {
+      font-size: 1.5em;
+      margin: 5px 0;
+    }
+    .humiditydisplay {
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+    .descdisplay {
+      font-weight: bold;
+      font-style: italic;
+      font-size: 2em;
+    }
+    .weatheremoji {
+      font-size: 5em;
+      margin: 0;
+    }
+    .errordisplay {
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+  </style>
+</html>

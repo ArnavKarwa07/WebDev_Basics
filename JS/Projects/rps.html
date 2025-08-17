@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+  </head>
+  <body>
+    <h1>Rock - Paper - Scissors</h1>
+    <div class="choices">
+      <button onclick="playgame('rock')">🪨</button>
+      <button onclick="playgame('paper')">📃</button>
+      <button onclick="playgame('scissors')">✂️</button>
+    </div>
+    <div id="playerdisplay">PLAYER:</div>
+    <div id="computerdisplay">COMPUTER:</div>
+
+    <div id="resultdisplay"></div>
+
+    <div class="scoredisplay">Player score:
+        <span id="playerscoredisplay">0</span>
+    </div>
+    <div class="scoredisplay">Computer score:
+        <span id="computerscoredisplay">0</span>
+    </div>
+    <script src="rps.js"></script>
+  </body>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: 3.5rem;
+    }
+    .choices {
+      margin-bottom: 30px;
+    }
+    .choices button {
+      font-size: 7.5rem;
+      min-width: 150px;
+      margin: 0 10px;
+      border-radius: 300px;
+      background-color: aqua;
+      cursor: pointer;
+      transition: background-color 0.5s ease;
+    }
+    .choices button:hover {
+      background-color: lightblue;
+    }
+    #playerdisplay,
+    #computerdisplay {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    #resultdisplay {
+      font-size: 4.5rem;
+      margin: 30px;
+    }
+    .greentext, #playerscoredisplay {
+      color: rgb(0, 255, 0);
+    }
+    .redtext, #computerscoredisplay {
+      color: rgb(255, 0, 0);
+    }
+    .scoredisplay{
+        font-size: 2rem;
+    }
+  </style>
+</html>

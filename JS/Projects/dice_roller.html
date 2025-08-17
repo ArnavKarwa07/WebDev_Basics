@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller</title>
+</head>
+<body>
+    <div id="container">
+        <h1>Dice roller</h1>
+        <label>Number of dice:</label>
+        <input type="number" value="1" min="1" id="numofdice">
+        <button onclick="rolldice()">Roll dice</button>
+        <div id="diceresult"></div>
+        <div id="diceimages"></div>
+    </div>
+    <script src="dice_roller.js"></script>
+</body>
+<style>
+    #container {
+        font-family: 'Times New Roman', Times, serif;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        font-size: 2rem;
+        font-weight: bold;
+    }
+    button{
+        font-size: 1.5rem;
+        margin: 10px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: grey;
+        font-weight: bold;
+    }
+    button:hover{
+        background-color: darkgrey;
+    }
+    button:active{
+        background-color: lightgrey;
+    }
+    input{
+        font-size: 2rem;
+        width: 200px;
+        text-align: center;
+    }
+    #diceresult{
+        font-size: 2rem;
+        margin: 20px;
+    }
+    #diceimages img{
+        margin: 15px;
+        height: 100px;
+        width: 100px;
+    }
+</style>
+</html>
